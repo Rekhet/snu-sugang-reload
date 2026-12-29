@@ -1,0 +1,78 @@
+{
+  "extName": {
+    "message": "SNU Sugang Reload",
+    "description": "Extension name shown in browser and store listings."
+  },
+  "extDescription": {
+    "message": "A quick reload tool for the SNU course registration site (sugang.snu.ac.kr).",
+    "description": "Extension description shown in browser and store listings."
+  },
+  "actionTitle": {
+    "message": "SNU Sugang Reload",
+    "description": "Toolbar button tooltip."
+  },
+  "fabLabel": {
+    "message": "Reload",
+    "description": "Hover tooltip and accessible label for the icon-only floating button."
+  },
+  "fabBusy": {
+    "message": "Reloading...",
+    "description": "Busy label while reloading."
+  },
+  "statusReloading": {
+    "message": "Reloading...",
+    "description": "Status message while reloading the page."
+  },
+  "statusReady": {
+    "message": "Ready on sugang.snu.ac.kr",
+    "description": "Popup badge when active tab matches the target site."
+  },
+  "popupSubtitle": {
+    "message": "sugang.snu.ac.kr",
+    "description": "Popup subtitle specifying the target site."
+  },
+  "popupReloadButton": {
+    "message": "Reload",
+    "description": "Primary action button in popup."
+  },
+  "popupNotTarget": {
+    "message": "The active tab is not sugang.snu.ac.kr.",
+    "description": "Popup notice shown on other websites."
+  },
+  "popupOpenSite": {
+    "message": "Open sugang.snu.ac.kr",
+    "description": "Button to open SNU course registration site."
+  },
+  "popupPermissionTitle": {
+    "message": "Site permission required",
+    "description": "Title shown in popup when host permission is revoked."
+  },
+  "popupPermissionDesc": {
+    "message": "Grant access to sugang.snu.ac.kr to use this extension.",
+    "description": "Description shown in popup when host permission is missing."
+  },
+  "popupGrantPermission": {
+    "message": "Grant permission",
+    "description": "Button to request host permission."
+  },
+  "errPermissionDenied": {
+    "message": "Site permission required. Open the toolbar icon to grant access.",
+    "description": "Error toast when host permission is missing."
+  },
+  "errReloadFailed": {
+    "message": "Reload failed. Please try again.",
+    "description": "Error message when the reload action fails."
+  },
+  "errGeneric": {
+    "message": "An error occurred. Please try again shortly.",
+    "description": "Fallback error message."
+  },
+  "errPermissionGrantFailed": {
+    "message": "Permission was not granted.",
+    "description": "Error shown when user denies permission prompt."
+  },
+  "popupFooterNote": {
+    "message": "No data is collected or transmitted outside your browser.",
+    "description": "Short privacy reassurance in popup footer."
+  }
+}

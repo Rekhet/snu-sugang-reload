@@ -1,0 +1,22 @@
+{
+  "name": "snu-sugang-reload",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Jason <jason.rekhet.dev@gmail.com>",
+  "homepage": "https://rekhet.github.io/snu-sugang-reload/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rekhet/snu-sugang-reload.git"
+  },
+  "description": "Cross-browser MV3 extension for SNU course registration (sugang.snu.ac.kr).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "icons": "python3 scripts/generate_icons.py",
+    "store-assets": "python3 scripts/generate_store_assets.py",
+    "screenshots": "node scripts/capture_screenshots.mjs",
+    "build": "python3 scripts/build.py",
+    "test": "node --test tests/cookie-reset.test.mjs",
+    "verify": "node --check src/background.js src/content.js src/popup.js src/lib/webext.js src/lib/cookie-reset.js scripts/capture_screenshots.mjs tests/cookie-reset.test.mjs && npm test && npm run build"
+  }
+}

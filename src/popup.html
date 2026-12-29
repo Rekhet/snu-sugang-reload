@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SNU Sugang Reload</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <img class="logo" src="icons/icon-32.png" alt="" width="28" height="28" />
+        <div class="header-text">
+          <h1 id="title">SNU Sugang Reload</h1>
+          <p id="subtitle" class="subtitle"></p>
+        </div>
+      </header>
+
+      <section id="permission-section" class="card warning hidden" aria-live="polite">
+        <h2 id="permission-title" class="card-title"></h2>
+        <p id="permission-desc" class="card-desc"></p>
+        <button id="grant-btn" type="button" class="btn btn-primary"></button>
+      </section>
+
+      <section id="target-section" class="card hidden">
+        <div class="status-row">
+          <span id="status-dot" class="dot neutral" aria-hidden="true"></span>
+          <span id="status-text" class="status-text"></span>
+        </div>
+        <button id="reset-btn" type="button" class="btn btn-primary"></button>
+      </section>
+
+      <section id="other-section" class="card hidden">
+        <p id="other-desc" class="card-desc"></p>
+        <button id="open-site-btn" type="button" class="btn btn-secondary"></button>
+      </section>
+
+      <p id="feedback" class="feedback hidden" role="status" aria-live="polite"></p>
+
+      <footer class="footer">
+        <p id="footer-note"></p>
+      </footer>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
